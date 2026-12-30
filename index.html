@@ -19,6 +19,10 @@
     .linea { list-style: none; margin: 0; padding: 0; border-left: 3px solid #05506a; }
     .linea li { position: relative; padding: 0 0 18px 22px; }
     .linea li::before { content: ""; position: absolute; left: -9px; top: 6px; width: 15px; height: 15px; border-radius: 50%; background: #05506a; }
+    @media (max-width: 500px) {
+      nav { flex-wrap: nowrap; gap: 6px; }
+      nav a { flex: auto; padding: 8px 4px; font-size: 0.85rem; text-align: center; white-space: nowrap; }
+    }
   </style>
 </head>
 <body>
@@ -29,7 +33,7 @@
     <p>En control de producción aeronáutica consolidé cerca de 3,200 registros diarios con Power Query y creé reportes en Power BI para priorizar las órdenes de trabajo de cada aeronave.</p>
 
     <nav>
-      <a href="#caso">Caso destacado</a>
+      <a href="#caso">Caso</a>
       <a href="https://www.linkedin.com/in/daniel-heriberto-reyes-méndez">LinkedIn</a>
       <a href="https://github.com/HeribertoRey">GitHub</a>
       <a href="mailto:heribertorey2@gmail.com">Correo</a>
